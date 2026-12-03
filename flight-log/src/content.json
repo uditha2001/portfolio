@@ -1,0 +1,142 @@
+{
+  "name": "Uditha Imesh",
+  "title": "Associate Software Engineer",
+  "bio": "I’m a software engineer based in Sri Lanka. I build backend services in C# and ASP.NET Core and develop full-stack applications with React and Java. At FactNSoftware, I built the services behind chat, payments, and invoicing.\n\nI study Computer Science (Honours) at the University of Ruhuna, where I led the team that built an examination management system for the Department of Computer Science.",
+  "skills": [
+    "C#",
+    "ASP.NET Core",
+    "React",
+    "Java",
+    "Spring Boot",
+    "REST APIs",
+    "gRPC",
+    "SQL Server",
+    "PostgreSQL",
+    "MySQL",
+    "Docker",
+    "xUnit"
+  ],
+  "email": "udithaimesh4@gmail.com",
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/uditha2001"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/uditha-imesh-006853255/"
+    }
+  ],
+  "projects": [
+    {
+      "id": "examination-management",
+      "title": "Examination Management System",
+      "description": "A web application for the Department of Computer Science at the University of Ruhuna. It brings question papers, grading, and result processing into one workflow.",
+      "contribution": "I led the development team and worked across the Spring Boot backend and React frontend.",
+      "technologies": [
+        "Spring Boot",
+        "React",
+        "MySQL"
+      ],
+      "outcome": "",
+      "screenshots": [],
+      "demo": "",
+      "repository": "",
+      "featured": true
+    },
+    {
+      "id": "electronic-device-management",
+      "title": "Electronic Device Management System",
+      "description": "A desktop application for tracking electronic devices at Hakmana Pradeshiya Sabha.",
+      "contribution": "I built the JavaFX application for recording devices, managing assignments, and generating status reports.",
+      "technologies": [
+        "Java",
+        "JavaFX"
+      ],
+      "outcome": "",
+      "screenshots": [],
+      "demo": "",
+      "repository": "",
+      "featured": false
+    },
+    {
+      "id": "hdd-loc",
+      "title": "HDD-LOC",
+      "description": "My final-year research explores how to locate a fault when an XML, HTML, or JSON input causes a program to fail.",
+      "contribution": "I combined weighted hierarchical delta debugging with spectrum-based fault localization to rank suspicious parts of the input.",
+      "technologies": [
+        "Python",
+        "Delta debugging",
+        "Fault localization"
+      ],
+      "outcome": "I evaluated the approach on BugsInPy and compared it with four baseline methods.",
+      "screenshots": [],
+      "demo": "",
+      "repository": "",
+      "featured": false
+    },
+    {
+      "id": "liver-tumor-research",
+      "title": "Uncertainty in Liver Tumor Detection",
+      "description": "A research project on how reliably a segmentation model estimates its confidence when a medical image is perturbed.",
+      "contribution": "I studied probability calibration under FGSM and PGD perturbations and examined the limits of MC Dropout and evidential deep learning.",
+      "technologies": [
+        "Image segmentation",
+        "Uncertainty estimation"
+      ],
+      "outcome": "",
+      "screenshots": [],
+      "demo": "",
+      "repository": "",
+      "featured": false
+    },
+    {
+      "id": "space-portfolio",
+      "title": "Space Portfolio",
+      "description": "A personal portfolio told through four illustrated space scenes.",
+      "contribution": "",
+      "technologies": [
+        "React",
+        "CSS"
+      ],
+      "outcome": "",
+      "screenshots": [],
+      "demo": "",
+      "repository": "",
+      "featured": false
+    }
+  ],
+  "experience": [
+    {
+      "id": "factnsoftware",
+      "company": "FactNSoftware",
+      "title": "Software Engineer · Part-time consultant",
+      "start": "2026-01",
+      "end": "2026-11",
+      "current": false,
+      "responsibilities": [
+        "Designed REST and gRPC APIs in ASP.NET Core and worked with PostgreSQL, Docker, and Git.",
+        "Wrote unit and integration tests with xUnit."
+      ],
+      "achievements": [
+        "Built the chat, payment, and invoice microservices from scratch.",
+        "Integrated a third-party communication service and the PayHere payment gateway, and automated invoice generation."
+      ]
+    },
+    {
+      "id": "creativesoftware",
+      "company": "CreativeSoftware",
+      "title": "Software Engineer Intern",
+      "start": "2025-05",
+      "end": "2025-12",
+      "current": false,
+      "responsibilities": [
+        "Developed ASP.NET Core backend services and React features for multi-tenant applications.",
+        "Worked with SQL Server, Docker, Git, and Azure DevOps, and documented the services in Azure Wiki."
+      ],
+      "achievements": [
+        "Built and maintained REST APIs for service integrations and wrote xUnit unit and integration tests."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "before": {
+    "browser": "158.0.8127.107",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.101.7080)",
+    "freeMiB": 815,
+    "first": {
+      "entrance": {
+        "frames": 7,
+        "draws": 54,
+        "triangles": 24060,
+        "cpu50": 2.2,
+        "cpu95": 160.3,
+        "frame95": 249.57,
+        "worstMs": 2497.8
+      },
+      "wave": {
+        "frames": 109,
+        "draws": 54,
+        "triangles": 24060,
+        "cpu50": 0.9,
+        "cpu95": 1.8,
+        "frame95": 16.8,
+        "worstMs": 17
+      },
+      "waveCommits": 0,
+      "opening": {
+        "frames": 147,
+        "draws": 72,
+        "triangles": 29868,
+        "cpu50": 0.7,
+        "cpu95": 1.6,
+        "frame95": 16.8,
+        "worstMs": 99.9
+      },
+      "idle": {
+        "frames": 13,
+        "draws": 2,
+        "triangles": 0,
+        "cpu50": 0.2,
+        "cpu95": 0.3,
+        "frame95": 233.3,
+        "worstMs": 233.3
+      },
+      "longTasks": [
+        [
+          1973.0999999940395,
+          3750
+        ],
+        [
+          8552.800000011921,
+          165
+        ],
+        [
+          9241.699999988079,
+          265
+        ]
+      ],
+      "totalCommits": 16,
+      "dprBuffer": [
+        1080,
+        562
+      ],
+      "timerQuery": true
+    },
+    "cpu": [
+      [
+        1416,
+        "Ct",
+        "(e){let A=e.getContext(\"webgl\",{alpha:!0,antialias:!0,depth:!0,stencil:!1,premultipliedAlpha:!0"
+      ],
+      [
+        466,
+        "k",
+        "(){if(p.phase===\"section\")return;let i=A.getBoundingClientRect();b=Math.max(1,i.width),Y=Math.m"
+      ],
+      [
+        275,
+        "hA",
+        "(c,f,I=1){t=Math.max(1,c),g=Math.max(1,f);let D=Math.min(1.5,I),d=Math.max(1,Math.round(t*D)),y"
+      ],
+      [
+        185,
+        "hA",
+        "(c,f,I=1){t=Math.max(1,c),g=Math.max(1,f);let D=Math.min(1.5,I),d=Math.max(1,Math.round(t*D)),y"
+      ],
+      [
+        62,
+        "l",
+        "(c,f){let I=A.createProgram();a.push(I);for(let[y,G]of[[A.VERTEX_SHADER,c],[A.FRAGMENT_SHADER,f"
+      ],
+      [
+        13,
+        "PA",
+        "(c,f,I=St,D=kt){h(Y),A.uniformMatrix4fv(Y.inputs.uModel,!1,f),A.uniform4fv(Y.inputs.uColor,I),A"
+      ],
+      [
+        9,
+        "pt",
+        "(i){if(C=0,l||M||document.hidden||p.phase===\"section\"||!Q)return;let U=f;if(f=!1,U||(I=!1),u||("
+      ],
+      [
+        9,
+        "groundCorrection",
+        "(t){let g=-1/0;for(let{node:{world:n},positions:o}of r)for(let Q=0;Q<o.length;Q+=3){let C=n[0]*"
+      ],
+      [
+        6,
+        "_A",
+        "(c,f,I,D,d){B&&(h(O),A.uniform3f(O.inputs.uViewport,t,g,d),A.uniform2f(O.inputs.uParallax,f,I),"
+      ],
+      [
+        4,
+        "H",
+        "(c,f,I){A.bindBuffer(A.ARRAY_BUFFER,c.position),A.vertexAttribPointer(0,3,A.FLOAT,!1,0,0),I?(A."
+      ],
+      [
+        3,
+        "et",
+        "(){let e=atob(_t),A=document.createElement(\"canvas\");A.width=1024,A.height=512;let B=A.getConte"
+      ],
+      [
+        3,
+        "update",
+        "(m,F=0,P=!1){b=P,F>0&&!l?(w=!1,l=!0,u=b?0:h,Y(\"TABLET_ACTIVATION\",\"SitIdle\",{fade:b?0:.4}),M=b?"
+      ]
+    ],
+    "initialHeap": {
+      "heap": 5559492,
+      "dom": {
+        "documents": 1,
+        "nodes": 250,
+        "jsEventListeners": 202
+      },
+      "gpuObjects": {
+        "Program": 5,
+        "Shader": 0,
+        "Buffer": 140,
+        "Texture": 2
+      }
+    },
+    "endHeap": {
+      "heap": 5778016,
+      "dom": {
+        "documents": 1,
+        "nodes": 359,
+        "jsEventListeners": 205
+      },
+      "gpuObjects": {
+        "Program": 5,
+        "Shader": 0,
+        "Buffer": 140,
+        "Texture": 2
+      }
+    },
+    "metrics": [
+      {
+        "name": "LayoutDuration",
+        "value": 2.757439
+      },
+      {
+        "name": "RecalcStyleDuration",
+        "value": 0.627306
+      },
+      {
+        "name": "ScriptDuration",
+        "value": 2.588169
+      },
+      {
+        "name": "TaskDuration",
+        "value": 11.328739
+      }
+    ],
+    "errors": [],
+    "gpu": [
+      {
+        "rocks": 0.018854,
+        "other": 0.127395,
+        "globe": 0.20749900000000002,
+        "character": 0.175677
+      },
+      {
+        "rocks": 0.017812,
+        "other": 0.109895,
+        "globe": 0.215364,
+        "character": 0.176197
+      },
+      {
+        "rocks": 0.016562,
+        "other": 0.105677,
+        "globe": 0.214426,
+        "character": 0.176302
+      },
+      {
+        "rocks": 0.014427,
+        "other": 0.105729,
+        "globe": 0.213489,
+        "character": 0.175208
+      },
+      {
+        "rocks": 0.015677,
+        "other": 0.099999,
+        "globe": 0.206093,
+        "character": 0.176041
+      },
+      {
+        "rocks": 0.016458,
+        "other": 0.104218,
+        "globe": 0.21328,
+        "character": 0.17625
+      },
+      {
+        "rocks": 0.016927,
+        "other": 0.108436,
+        "globe": 0.214947,
+        "character": 0.176458
+      },
+      {
+        "rocks": 0.020364,
+        "other": 0.124895,
+        "globe": 0.213854,
+        "character": 0.186822
+      },
+      {
+        "rocks": 0.015781,
+        "other": 0.103176,
+        "globe": 0.217342,
+        "character": 0.173125
+      },
+      {
+        "rocks": 0.017447,
+        "other": 0.10671800000000001,
+        "globe": 0.210833,
+        "character": 0.177291
+      },
+      {
+        "rocks": 0.016197,
+        "other": 0.103958,
+        "globe": 0.21218700000000001,
+        "character": 0.184427
+      }
+    ],
+    "heap": [
+      {
+        "trips": 2,
+        "heap": 5292460,
+        "documents": 1,
+        "nodes": 207,
+        "jsEventListeners": 201,
+        "attached": 120
+      },
+      {
+        "trips": 6,
+        "heap": 5498692,
+        "documents": 1,
+        "nodes": 207,
+        "jsEventListeners": 201,
+        "attached": 120
+      },
+      {
+        "trips": 12,
+        "heap": 5694008,
+        "documents": 1,
+        "nodes": 207,
+        "jsEventListeners": 201,
+        "attached": 120
+      }
+    ]
+  },
+  "final": {
+    "browser": "158.0.8127.107",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x00009A78) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.101.7080)",
+    "freeMiB": 745,
+    "first": {
+      "entrance": {
+        "frames": 166,
+        "draws": 12,
+        "triangles": 21916,
+        "cpu50": 0.8,
+        "cpu95": 1.4,
+        "frame95": 17,
+        "worstMs": 349.9
+      },
+      "wave": {
+        "frames": 109,
+        "draws": 12,
+        "triangles": 21916,
+        "cpu50": 0.4,
+        "cpu95": 0.7,
+        "frame95": 16.8,
+        "worstMs": 16.9
+      },
+      "waveCommits": 0,
+      "opening": {
+        "frames": 152,
+        "draws": 30,
+        "triangles": 25324,
+        "cpu50": 0.8,
+        "cpu95": 1.3,
+        "frame95": 16.8,
+        "worstMs": 17.1
+      },
+      "idle": {
+        "frames": 0,
+        "draws": null,
+        "triangles": null,
+        "cpu50": null,
+        "cpu95": null,
+        "frame95": null,
+        "worstMs": null
+      },
+      "longTasks": [
+        [
+          191.5,
+          127
+        ],
+        [
+          906.5,
+          84
+        ]
+      ],
+      "totalCommits": 16,
+      "dprBuffer": [
+        1224,
+        637
+      ],
+      "timerQuery": true
+    },
+    "cpu": [
+      [
+        50,
+        "Bt",
+        "(t){let A=t.getContext(\"webgl\",{alpha:!0,antialias:!0,depth:!0,stencil:!1,premultipliedAlpha:!0"
+      ],
+      [
+        8,
+        "J",
+        "(a){if(m=0,i||s||document.hidden||h.phase===\"section\"||!l)return;let H=u?Math.max(0,(a-u)/1e3):"
+      ],
+      [
+        5,
+        "I",
+        "(){if(h.phase===\"section\")return;let a=A.getBoundingClientRect();c=Math.max(1,a.width),w=Math.m"
+      ],
+      [
+        5,
+        "w",
+        "(r,C,I){A.bindBuffer(A.ARRAY_BUFFER,r.position),A.vertexAttribPointer(0,3,A.FLOAT,!1,0,0),I?(A."
+      ],
+      [
+        5,
+        "groundCorrection",
+        "(E){let p=-1/0;for(let{node:{world:c},positions:w}of m)for(let U=0;U<w.length;U+=3){let h=c[0]*"
+      ],
+      [
+        4,
+        "",
+        "(E,p)=>{if(E.mesh!==void 0)for(let c of t.gltf.meshes[E.mesh].primitives){let w=t.read(c.attrib"
+      ],
+      [
+        4,
+        "pose",
+        "(){DA(u.transform,u.position,JA(u.angle,u.bank),[1,1,1]);for(let{node:i,parent:s,translationOnl"
+      ],
+      [
+        3,
+        "q",
+        "(r,C,I=40,d=0,y=0){l=r,m=C,u=I,i=RA(l,m,u,n/g,d,y),Q++}function BA(r,C,I=1){n=Math.max(1,r),g=M"
+      ],
+      [
+        2,
+        "IA",
+        "(r,C,I,d=0){C<=0||(gA(r,C,[.12,.81,1,I===-1?.7:I===-2?.37:.23+.23*d]),c(x),A.uniformMatrix4fv(x"
+      ],
+      [
+        2,
+        "AA",
+        "(){return new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1])}function DA(t,A,B,e){let[o,M,f,n]"
+      ],
+      [
+        2,
+        "eA",
+        "(r,C,I=Ft,d=Ut){c(h),A.uniformMatrix4fv(h.inputs.uModel,!1,C),A.uniform4fv(h.inputs.uColor,I),A"
+      ],
+      [
+        2,
+        "YA",
+        "(t,A)=>t.map((B,e)=>B+A[e]);function EB({canvas:t,host:A,labels:B,greeting:e,signal:o,onReady:M"
+      ]
+    ],
+    "initialHeap": {
+      "heap": 4694564,
+      "dom": {
+        "documents": 1,
+        "nodes": 244,
+        "jsEventListeners": 204
+      },
+      "gpuObjects": {
+        "Program": 4,
+        "Shader": 0,
+        "Buffer": 15,
+        "Texture": 1
+      }
+    },
+    "endHeap": {
+      "heap": 4961820,
+      "dom": {
+        "documents": 1,
+        "nodes": 353,
+        "jsEventListeners": 207
+      },
+      "gpuObjects": {
+        "Program": 4,
+        "Shader": 0,
+        "Buffer": 15,
+        "Texture": 1
+      }
+    },
+    "metrics": [
+      {
+        "name": "LayoutDuration",
+        "value": 0.195714
+      },
+      {
+        "name": "RecalcStyleDuration",
+        "value": 0.180444
+      },
+      {
+        "name": "ScriptDuration",
+        "value": 1.578044
+      },
+      {
+        "name": "TaskDuration",
+        "value": 4.045833
+      }
+    ],
+    "errors": [],
+    "gpu": [
+      {
+        "other": 0.128489,
+        "globe": 0.220884,
+        "character": 0.23958200000000002
+      },
+      {
+        "other": 0.12895800000000002,
+        "globe": 0.210832,
+        "character": 0.223854
+      },
+      {
+        "other": 0.131613,
+        "globe": 0.212395,
+        "character": 0.22150899999999998
+      },
+      {
+        "other": 0.11202999999999999,
+        "globe": 0.21473799999999998,
+        "character": 0.22979
+      },
+      {
+        "other": 0.129062,
+        "globe": 0.208645,
+        "character": 0.227238
+      },
+      {
+        "other": 0.114635,
+        "globe": 0.21260300000000001,
+        "character": 0.226718
+      },
+      {
+        "other": 0.11583299999999999,
+        "globe": 0.217707,
+        "character": 0.253645
+      },
+      {
+        "other": 0.10703,
+        "globe": 0.209166,
+        "character": 0.221041
+      },
+      {
+        "other": 0.109374,
+        "globe": 0.21051899999999998,
+        "character": 0.23536400000000002
+      },
+      {
+        "other": 0.109947,
+        "globe": 0.214113,
+        "character": 0.22817600000000002
+      },
+      {
+        "other": 0.12775999999999998,
+        "globe": 0.216041,
+        "character": 0.230833
+      },
+      {
+        "other": 0.124478,
+        "globe": 0.215677,
+        "character": 0.240988
+      }
+    ],
+    "heap": [
+      {
+        "trips": 2,
+        "heap": 4298712,
+        "documents": 1,
+        "nodes": 189,
+        "jsEventListeners": 198,
+        "attached": 107
+      },
+      {
+        "trips": 6,
+        "heap": 4398616,
+        "documents": 1,
+        "nodes": 189,
+        "jsEventListeners": 198,
+        "attached": 107
+      },
+      {
+        "trips": 12,
+        "heap": 4486960,
+        "documents": 1,
+        "nodes": 189,
+        "jsEventListeners": 198,
+        "attached": 107
+      }
+    ]
+  }
+}

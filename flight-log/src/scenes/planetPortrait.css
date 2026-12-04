@@ -1,0 +1,28 @@
+﻿.planet-turntable {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+  aspect-ratio: 1;
+}
+.planet-turntable > img, .planet-turntable > canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.planet-turntable > canvas {
+  position: absolute;
+  inset: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.planet-turntable[data-rendered] > img { visibility: hidden; }
+.planet-turntable[data-rendered] > canvas { visibility: visible; }
+.destination-portrait .planet-turntable { height: auto; aspect-ratio: 1; max-height: 43vh; }
+.destination-portrait .planet-turntable canvas {
+  filter: drop-shadow(0 0 20px color-mix(in srgb,var(--planet-color) 32%,transparent));
+}
+

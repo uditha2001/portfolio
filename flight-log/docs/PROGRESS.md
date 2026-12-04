@@ -1,5 +1,38 @@
 # Project handoff
 
+## Background simplification and foreground profiling
+
+Restored a stationary nebula and starfield with occasional CSS flights from a two-element pool. Removed the instanced rock pass and framebuffer copy. Batched the original suit, reduced duplicate clip sampling and measured startup, idle, waves, camera movement and repeated navigation in production. [Verification](TESTING.md)
+
+## Holographic portfolio · 2026-12-04
+
+Integrated the pre-rendered About page, original articulated astronaut, wrist-mounted tablet, projected solar system and five content-backed sections. The existing local editor, source model, art and professional URLs are preserved. The runtime uses one persistent on-demand renderer. Original spaceship and dialogue resources are outside the build allowlist.
+
+The production build, five unit checks and the desktop and touch-emulation journeys passed. The measured homepage transfer fell by 29.8%, the ordinary map transition took 2.54 seconds and settled idle submitted zero frames in the two-second sample. [Measurement conditions and visual evidence](TESTING.md)
+
+Physical-device profiling and delivery of an approved public CV remain open. Earlier entries below document superseded releases.
+
+## Original animated astronaut and Yes launch
+
+The home crew now uses the supplied astronaut GLB and matching model-derived stills. The illustrated spacecraft carries the same pilot through the map and loading view. The home timeline advances on elapsed foreground time even when the model or animation frames are unavailable. The galaxy opens independently of its thumbnails. Desktop and mobile browser checks covered the normal trip, return, repeat, slow images, corrupt GLB and suspended frames. [Verification and screenshots](TESTING.md)
+
+## Cartoon crew and destination targeting
+
+The original seated pilot is now the Terralis character from first paint through homecoming. The home ship uses layers derived from the same piloted cartoon ship as the galaxy. The map measures the selected portrait and flies the ship into its centre while preparing that destination. All six approaches passed in desktop and mobile Chrome. A viewport resize during travel also retained the correct endpoint. All six illustrated surfaces turn around the vertical axis on the selector, with the same renderer on the five destination pages. Reduced motion uses the original stills. See the latest [test results](TESTING.md).
+
+## Motion and dialogue revision
+
+Added falling stars and drifting asteroids behind the scenes, independent rotation for all six map illustrations, and left-entry/right-exit travel on Terralis, the galaxy map and the loading screen. The cockpit dialogue panel shows one message at a time with reading time, manual advancement and an introduction shortcut. See [browser verification](TESTING.md).
+
+## 2026-12-03 · Terralis Phase 1
+
+Implemented the approved local journey, including both real animated GLBs, all six individual planet illustrations, reference-based home and galaxy compositions, horizontal asset loading, five temporary pages and repeatable homecoming. The starting worktree was clean on main at 11ba1e6. This work used two contributors with separate model and interface ownership. Integration and browser verification were performed by the main agent.
+
+Desktop Chrome exercised the full model path, all destinations, decline/reconsider, return, repeat travel and browser history. Mobile, WebGL fallback, artificial network hold during loading, professional links and quality selection were tested separately. The comparison pass corrected the ground sitting pose, title outlines, sky patch, bubble text inset and responsive map heading. See [verification](TESTING.md) and [remaining work](TASKS.md).
+
+The entries below record earlier iterations and their then-current constraints.
+
+
 ## 2026-12-03 · Repository discovery
 
 **Completed by the main agent.** The Git root is `D:\portfilo\flight-log`. The visitor experience is the home page at `http://127.0.0.1:4173/`. The owner requested analysis and documentation before further application work.

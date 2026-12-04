@@ -1,106 +1,109 @@
-import { useEffect, useRef, useState } from 'react';
-import { createRoot } from 'react-dom/client';
-import { name, title, bio, email, socials } from './content.json';
-import SpaceMotion from './SpaceMotion.jsx';
+import {lazy,Suspense,useState,useRef,useReducer,useEffect,useLayoutEffect,useCallback} from 'react';
+import {createRoot} from 'react-dom/client';
+import {sections,readRoute,enter,journey} from './journey.js';
+import {Header,HomeIntro,Dialog,Icon} from './PortfolioUI.jsx';
+import {SpaceSky} from './SpaceSky.jsx';
 import './site.css';
-function webUrl(value) {
-  try { const url = new URL(value); return ['https:', 'http:'].includes(url.protocol) ? url.href : ''; }
-  catch { return ''; }
+
+const loadSection=()=>import('./SectionPage.jsx');
+const SectionPage=lazy(loadSection);
+
+function readPreference(key,fallback) {
+  try{return localStorage.getItem('terralis-'+key)||fallback}catch{return fallback}
 }
-function External({ url, children }) {
-  const href = webUrl(url);
-  return href ? <a href={href} target="_blank" rel="noopener noreferrer">{children}</a> : null;
+function savePreference(key,value) {
+  try{localStorage.setItem('terralis-'+key,value)}catch{/* Use the current session. */}
 }
-function Socials() {
-  return socials.some(s => webUrl(s.url)) && <nav className="socials" aria-label="Social profiles">
-    {socials.map((s,i) => <External key={i} url={s.url}>{s.label}</External>)}</nav>;
-}
-function Contact({ dialog }) {
-  return <dialog ref={dialog} aria-labelledby="contact-title" onClick={e=>{if(e.target===dialog.current)dialog.current.close();}}>
-    <article><button className="close" aria-label="Close contact" onClick={()=>dialog.current.close()}>×</button><h2 id="contact-title">Contact me</h2>
-    {email && <a href={'mailto:'+email}>{email}</a>}
-    {socials.map((s,i)=><External key={i} url={s.url}>{s.label}</External>)}
-    {!email && !socials.length && <p>Contact details will appear here once published.</p>}
-    <small>Space artwork adapted from <External url="https://www.figma.com/community/file/1192903581929005722/space-themed-portfolio">Jayendra Awasthi’s Space themed portfolio</External> under <External url="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</External>.</small></article>
-  </dialog>;
-}
-function Home() {
-  const [bioOpen, setBioOpen] = useState(false);
-  const contact = useRef(null);
-  const pilot = useRef(null);
-  const closeButton = useRef(null);
-  const opener = useRef(null);
-  const [paused,setPaused] = useState(false);
-  const [allowMotion,setAllowMotion] = useState(() => !matchMedia('(prefers-reduced-motion: reduce)').matches && !document.hidden);
-  useEffect(() => {
-    const preference = matchMedia('(prefers-reduced-motion: reduce)');
-    const sync = () => setAllowMotion(!preference.matches && !document.hidden);
-    preference.addEventListener('change',sync);
-    document.addEventListener('visibilitychange',sync);
-    return () => { preference.removeEventListener('change',sync); document.removeEventListener('visibilitychange',sync); };
+
+function Portfolio(){
+  const [nav,dispatch]=useReducer(journey,null,()=>enter(readRoute(location.hash)));
+  const [ready,setReady]=useState('pending'),[dialog,setDialog]=useState(null);
+  const [mountStage,setMountStage]=useState(()=>nav.phase!=='section');
+  const [systemReduce,setSystemReduce]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const [pause,setPause]=useState(()=>readPreference('pause','false')==='true');
+  const [quality,setQuality]=useState(()=>readPreference('quality','medium'));
+  const host=useRef(null),canvas=useRef(null),labels=useRef([]),api=useRef(null),live=useRef(nav),lastPlanet=useRef(null);
+  const greeting=useRef(null);
+  const reduced=pause||systemReduce, opts=useRef(null);
+  live.current=nav;opts.current={reduced,paused:!!dialog,quality};
+  const go=useCallback(route=>{
+    if(route===live.current.route)return;
+    if(sections.some(s=>s.id===route))lastPlanet.current=route;
+    history.pushState(null,'','#'+route);
+    dispatch({type:'navigate',route});
   },[]);
-
-  function toggleBio(event) {
-    if (bioOpen) {
-      setBioOpen(false);
-      requestAnimationFrame(() => {
-        const target = opener.current?.isConnected ? opener.current : pilot.current;
-        target?.focus({ preventScroll: true });
-      });
-    } else {
-      opener.current = event?.currentTarget || pilot.current;
-      setBioOpen(true);
+  const complete=useCallback(generation=>dispatch({type:'complete',generation}),[]);
+  useEffect(()=>{if(nav.phase!=='section')setMountStage(true)},[nav.phase]);
+  useEffect(()=>{
+    const query=matchMedia('(prefers-reduced-motion: reduce)');
+    const change=()=>setSystemReduce(query.matches);
+    const back=()=>dispatch({type:'navigate',route:readRoute(location.hash)});
+    query.addEventListener('change',change);
+    window.addEventListener('popstate',back);window.addEventListener('hashchange',back);
+    return ()=>{query.removeEventListener('change',change);window.removeEventListener('popstate',back);window.removeEventListener('hashchange',back)};
+  },[]);
+  useEffect(()=>{
+    if(!mountStage)return;
+    const controller=new AbortController();
+    function fail(){setReady('fallback');controller.abort();api.current?.dispose();api.current=null}
+    import('./universe/stage.js').then(({createStage})=>{
+      if(controller.signal.aborted)return;
+      api.current=createStage({canvas:canvas.current,host:host.current,labels:labels.current,greeting:greeting.current,
+        signal:controller.signal,onReady:()=>setReady('live'),onFail:fail,onSelect:go,onComplete:complete});
+      api.current.options(opts.current);api.current.state(live.current);
+    }).catch(()=>{if(!controller.signal.aborted)fail()});
+    return ()=>{controller.abort();api.current?.dispose();api.current=null};
+  },[go,complete,mountStage]);
+  useLayoutEffect(()=>{
+    api.current?.options(opts.current);api.current?.state(nav);
+    if(ready!=='live'&&['opening','closing','focusing'].includes(nav.phase))complete(nav.generation);
+  },[nav,ready,reduced,quality,dialog,complete]);
+  useLayoutEffect(()=>{
+    const title=sections.find(s=>s.id===nav.route)?.name||(nav.route==='home'?'Terralis':'My Universe');
+    document.title=title+' | Uditha Imesh';
+    if(!nav.generation)return;
+    if(nav.phase==='map'){
+      document.getElementById('world-'+(lastPlanet.current||sections[0].id))?.focus({preventScroll:true});
+    }else if(nav.phase==='home'||nav.phase==='section'){
+      document.querySelector(nav.phase==='home'?'.intro h1':'.section-page h1')?.focus({preventScroll:true});
     }
+    if(nav.phase!=='focusing')window.scrollTo({top:0,behavior:'instant'});
+  },[nav]);
+  const home=nav.phase==='home'||nav.phase==='closing';
+  const section=nav.phase==='section', showMap=nav.phase==='map'||nav.phase==='focusing';
+  useEffect(()=>{if(nav.phase==='focusing')void loadSection()},[nav.phase]);
+  function keyControl(e){
+    const keys={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down','+':'in','=':'in','-':'out',Home:'reset'};
+    if(nav.phase==='map'&&keys[e.key]){e.preventDefault();api.current?.control(keys[e.key])}
   }
-
-  useEffect(() => {
-    if (bioOpen) closeButton.current?.focus({ preventScroll: true });
-    function onKeyDown(event) {
-      if (contact.current?.open || event.altKey || event.ctrlKey || event.metaKey) return;
-      if ((event.key === 'Escape' && bioOpen) ||
-          (event.key === 'Enter' && [document.body, document.documentElement, document.getElementById('intro')].includes(event.target))) {
-        event.preventDefault();
-        toggleBio();
-      }
-    }
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
-  }, [bioOpen]);
-
-  return <>
-    <a className="skip" href="#intro">Skip to introduction</a>
-    <header>
-      <a className="brand" href="#intro" aria-label={name+' home'}><span className="brand-orbit" aria-hidden="true">✦</span>{name}</a>
-      <div className="header-actions">
-        <button className="motion-switch" aria-label={paused?'Resume sky and Earth animation':'Pause sky and Earth animation'} title={paused?'Resume animation':'Pause animation'} onClick={()=>setPaused(p=>!p)}>{paused?'▶':'Ⅱ'}</button>
-        <button className="contact" onClick={()=>contact.current.showModal()}>Contact Me</button>
+  return <div className={'app '+(home?'at-home':'away')+(reduced?' reduce':'')} data-phase={nav.phase} data-renderer={ready}>
+    <a className="skip" href="#main-content" onClick={e=>{e.preventDefault();document.getElementById('main-content').focus()}}>Skip to content</a>
+    <Header route={nav.route} go={go} onCV={()=>setDialog('cv')}/>
+    <main id="main-content" tabIndex="-1" className={'bridge'+(section?' reading':'')}>
+      <SpaceSky suspended={reduced||section||!!dialog}/>
+      <div className={'hero-copy'+(home?'':' hidden-copy')} inert={!home} aria-hidden={!home}><HomeIntro go={go}/></div>
+      <div className={'stage-wrap'+(section?' covered':'')} onKeyDown={keyControl} aria-hidden={section} inert={section}>
+        <div className="field-marks" aria-hidden="true"><i/><i/><i/><i/></div>
+        <div className="stage" ref={host}>
+          <canvas ref={canvas} aria-hidden="true"/>
+          <span className="wave-greeting" ref={greeting}>Hi! I'm Uditha.</span>
+          {ready!=='live'&&home&&<div className={'orbit-still'+(ready==='fallback'||reduced?' seated':'')} role="img" aria-label="Astronaut with a holographic tablet on Earth"/>}
+          <div className={'world-labels'+(ready==='live'?' spatial':' directory')} aria-label="Portfolio sections" aria-describedby={ready==='live'?'map-keys':undefined} role="navigation" hidden={!showMap} inert={nav.phase!=='map'}>
+            <span id="map-keys" hidden>Tab between sections and press Enter to open one. Arrow keys rotate the view. Plus and minus zoom. Home resets the view.</span>
+            {sections.map((s,i)=><button id={'world-'+s.id} key={s.id} ref={el=>{labels.current[i]=el}} data-world={i} onFocus={()=>api.current?.hover(i)} onBlur={()=>api.current?.hover(-1)} onClick={e=>{if(nav.phase==='map'&&(!e.detail||api.current?.allowClick()!==false))go(s.id)}}>{s.name}</button>)}
+          </div>
+        </div>
+        {home&&<><div className="earth-key" aria-hidden="true"><i/><span>Earth<small>Home orbit</small></span></div>
+        {ready==='live'&&!reduced&&<button className="wave-cue" onClick={()=>api.current?.wave()}><Icon name="hand" size={15}/><span className="mouse-hint">Hover to wave</span><span className="touch-hint">Tap to wave</span></button>}</>}
       </div>
-    </header>
-    <main id="intro" className="scene scene-intro active" tabIndex={-1}>
-      <div className="landscape" aria-hidden="true"/>
-      <SpaceMotion index={0} active running={allowMotion && !paused}/>
-      <div className="heading">
-        <div className="rule" aria-hidden="true"><i/><span>A message from Earth</span></div>
-        <h1><img src="./art/greeting.png" alt="Hello fellow galaxy member"/></h1>
-        <div className="rule reverse" aria-hidden="true"><i/><span>A message from Earth</span></div>
-      </div>
-      <Socials/>
-      <div className="identity">
-        <span className="smallcap">I am</span><p className="name">{name}</p>
-        {title && <span className="profession">{title}</span>}
-      </div>
-      <button className="pilot" ref={pilot} onClick={toggleBio} aria-controls="biography" aria-expanded={bioOpen} aria-label={(bioOpen?'Close':'Open')+' biography for '+name}>
-        <img src="./art/astronaut.webp" alt=""/>
-      </button>
-      <button className="open-control" hidden={bioOpen} onClick={toggleBio} aria-controls="biography" aria-expanded={bioOpen}>Click<br/>to Open</button>
-      <section className="glass" id="biography" aria-labelledby="bio-heading" hidden={!bioOpen}>
-        <button className="close" ref={closeButton} onClick={toggleBio} aria-label="Close biography">×</button>
-        <h2 id="bio-heading">About {name}</h2><p>{bio}</p>
-      </section>
-      <div className="foot-control"><button aria-controls="biography" aria-expanded={bioOpen} onClick={toggleBio}><kbd>↵</kbd>{bioOpen?'Close':'Open'}</button></div>
+      {!home&&!section&&<div className="map-heading"><button className="back" onClick={()=>go('home')}><Icon name="back" size={14}/>About me</button><h1 tabIndex="-1">My universe<span>.</span></h1><p>{ready==='live'?'Select a planet to explore my portfolio.':'Choose a portfolio section.'}</p></div>}
+      {showMap&&ready==='live'&&<div className="map-tools" onKeyDown={keyControl}><span>Drag to rotate <b>·</b> Scroll or pinch to zoom</span><div>{[['out','minus','Zoom out'],['in','plus','Zoom in'],['reset','reset','Reset view']].map(([cmd,icon,label])=><button key={cmd} aria-label={label} title={label} onClick={()=>api.current?.control(cmd)}><Icon name={icon}/></button>)}</div></div>}
+      {section&&<Suspense fallback={<article className="section-page"><h1 tabIndex="-1">{sections.find(s=>s.id===nav.route)?.name}</h1></article>}><SectionPage id={nav.route} go={go}/></Suspense>}
     </main>
-    <Contact dialog={contact}/>
-  </>;
+    <footer className="footer"><span className="location"><Icon name="pin" size={15}/>Based in Sri Lanka</span><div>
+      {!systemReduce&&<button aria-pressed={pause} onClick={()=>{setPause(!pause);savePreference('pause',String(!pause))}}><Icon name={pause?'play':'pause'} size={14}/>{pause?'Motion off':'Motion on'}</button>}
+      <button onClick={()=>setDialog('about')}>About Terralis</button></div></footer>
+    <Dialog kind={dialog} onClose={()=>setDialog(null)} quality={quality} setQuality={q=>{setQuality(q);savePreference('quality',q)}}/>
+  </div>;
 }
-
-createRoot(document.getElementById('root')).render(<Home/>);
+createRoot(document.getElementById('root')).render(<Portfolio/>);

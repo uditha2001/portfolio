@@ -1,0 +1,234 @@
+.universe-scene {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: max(100svh, 38rem);
+  overflow: hidden;
+  color: #fbf8ff;
+  background: #0b091c;
+}
+.home-art, .galaxy-environment { position: absolute; z-index: -2; pointer-events: none; }
+.home-art { inset: 0 auto 0 50%; width: max(100%, 108svh); transform: translateX(-50%); }
+.home-sky, .home-ground { position: absolute; display: block; left: 0; width: 100%; max-width: none; }
+.home-sky { top: 0; height: 100%; }
+.home-ground { bottom: 0; height: 44.3564%; }
+.terralis-home { --crew-x: .49; --crew-ground: .619; --crew-size: .174; }
+.universe-title {
+  position: absolute;
+  top: 11.2%; left: 50%;
+  width: max-content; max-width: 94%;
+  transform: translateX(-50%);
+  text-align: center;
+  pointer-events: none;
+}
+.title-rails { display: flex; align-items: center; flex-direction: column; gap: clamp(.2rem,.7vh,.42rem); }
+.title-rails::before, .title-rails::after {
+  content: '';
+  width: 94%; height: clamp(3px,.75vh,7px);
+  border: 1px solid #e5caff; border-radius: 2px;
+  box-shadow: 0 0 3px #ab77ed, 0 0 9px #a15afa80, inset 0 0 3px #ac72e8;
+}
+.universe-title h1 {
+  margin: 0;
+  font-family: 'Arial Black',Arial,sans-serif;
+  font-size: clamp(3.4rem,min(7.9vh,6.4vw),6.2rem);
+  font-weight: 850; line-height: 1; letter-spacing: .025em; text-transform: uppercase;
+  color: #211436;
+  paint-order: stroke fill;
+  -webkit-text-stroke: clamp(1.3px,.13vw,2px) #fcf3ff;
+  filter: drop-shadow(0 0 1px #e5b6ff) drop-shadow(0 0 4px #a15be1);
+}
+.universe-title h1:focus { outline: none; }
+.universe-title p {
+  display: flex; justify-content: center; align-items: center; gap: .65em;
+  margin: clamp(.65rem,1.55vh,1rem) 0 0;
+  color: #f2ecff;
+  font: 600 clamp(.75rem,1.01vw,1.05rem)/1.4 'Bahnschrift','Segoe UI',sans-serif;
+  letter-spacing: .26em; text-transform: uppercase; text-shadow: 0 1px 5px #0b061c;
+}
+.universe-title p i { font-size: .83em; font-style: normal; color: #ead3fc; }
+.home-transmission, .galaxy-transmission { position: absolute; z-index: 3; }
+.home-transmission { left: 58.4%; bottom: 39.8%; width: clamp(16.75rem,24.8%,24rem); }
+.galaxy-map, .destination-scene {
+  background: radial-gradient(ellipse at 21% 89%,#252259 0,transparent 50%),
+              radial-gradient(ellipse at 88% 50%,#241044 0,transparent 44%),
+              linear-gradient(#0a081c 4%,#101038 54%,#172248 100%);
+}
+.galaxy-environment, .galaxy-stars { inset: 0; overflow: hidden; }
+.galaxy-stars { position: absolute; background: url('./art/universe/stars.webp') center / 900px 640px repeat; opacity: .85; }
+.galaxy-environment img { position: absolute; display: block; }
+.galaxy-nebula { left: 0; top: 0; width: 28%; max-width: 34rem; }
+.galaxy-horizon { right: 0; bottom: -1px; width: 65.2%; height: 28.2%; }
+.galaxy-rock { width: 8%; }
+.rock-near { right: 9%; top: 61%; transform: rotate(-7deg); }
+.rock-far { left: 1%; top: 61%; width: 3.7%; transform: rotate(-82deg); opacity: .73; }
+.galaxy-map .universe-title { top: 6%; }
+.galaxy-map .universe-title h1 { font-size: clamp(1.8rem,min(3.05vw,5vh),4rem); letter-spacing: -.005em; }
+.galaxy-map .title-rails::before, .galaxy-map .title-rails::after { width: 74%; }
+.galaxy-map .universe-title p { font-size: clamp(.72rem,.94vw,1rem); }
+.planet-navigation {
+  position: absolute; top: 25.2%; left: 2%; width: 96%;
+  display: flex; align-items: flex-start; justify-content: space-between; isolation: isolate;
+}
+.planet-choice {
+  position: relative; display: flex; min-width: 0; flex: 1 1 0; flex-direction: column; align-items: center;
+  padding: .4rem .14rem .65rem; border: 0; border-radius: .7rem;
+  color: #fff; background: transparent; cursor: pointer; font-family: 'Bahnschrift','Segoe UI',sans-serif;
+}
+.planet-category {
+  white-space: nowrap; font-size: clamp(.85rem,min(1.35vw,2.15vh),1.32rem);
+  font-weight: 750; text-transform: uppercase; line-height: 1.15;
+  text-shadow: 0 2px 4px #100a2c, 0 0 10px #15112d;
+}
+.planet-connector {
+  display: block; position: relative; width: 1px; height: clamp(16px,3.5vh,31px); margin-top: .45rem;
+  background: linear-gradient(var(--planet-color),transparent); box-shadow: 0 -3px 9px var(--planet-color);
+}
+.planet-connector::before {
+  content: ''; position: absolute; top: -1px; left: -2px;
+  width: 5px; height: 5px; border-radius: 50%; background: #fff; box-shadow: 0 0 5px 2px var(--planet-color);
+}
+.planet-portrait {
+  display: grid; place-items: center; width: 100%; height: clamp(4.5rem,min(13.9vw,21vh),15rem);
+  transition: transform .23s ease, filter .23s ease;
+  filter: drop-shadow(0 0 6px color-mix(in srgb, var(--planet-color) 32%,transparent));
+}
+.planet-portrait img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
+.planet-plaque {
+  position: relative; isolation: isolate; display: grid; place-items: center;
+  margin-top: clamp(.5rem,1.3vh,1rem); min-width: 71%; padding: .4em .72em .31em; color: #fff;
+  font-size: clamp(.82rem,min(1.27vw,2.1vh),1.27rem); font-weight: 750; line-height: 1.1;
+  white-space: nowrap; text-transform: uppercase;
+  filter: drop-shadow(0 0 1px white) drop-shadow(0 0 4px var(--planet-color));
+}
+.planet-plaque::before, .planet-plaque::after {
+  position: absolute; z-index: -1; inset: 0; content: ''; background: var(--planet-color);
+  clip-path: polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px);
+}
+.planet-plaque::after { inset: 1.5px; background: linear-gradient(#1f1837,#0d0d27); }
+.planet-choice:focus-visible, .destination-return:focus-visible { outline: 2px solid #b8faff; outline-offset: 3px; }
+.planet-choice:is(:hover,:focus-visible,[data-selected='true']) .planet-portrait {
+  transform: translateY(-3%) scale(1.06); filter: drop-shadow(0 0 9px color-mix(in srgb, var(--planet-color) 64%,transparent));
+}
+.planet-choice:is(:hover,:focus-visible,[data-selected='true']) .planet-plaque::after { background: color-mix(in srgb,var(--planet-color) 32%,#110f2a); }
+.planet-choice[data-selected='true'] .planet-portrait { transition:none; }
+.map-orbits { position: absolute; z-index: -1; left: -5%; top: 32%; width: 110%; height: 23%; pointer-events: none; transform: rotate(-2deg); }
+.map-orbits i { position: absolute; inset: 0; border: 1px solid #8066e633; border-bottom: 2px solid #6155e745; border-radius: 50%; }
+.map-orbits i:nth-child(2) { inset: 8% 12% -2%; transform: rotate(1.6deg); }
+.map-orbits i:nth-child(3) { inset: 23% 26% 2%; border-color: #3497d84d; }
+.galaxy-crew { position: absolute; left: 6.3%; top: 64.3%; width: min(35%,59vh); pointer-events: none; }
+.galaxy-ship { position: relative; width: 100%; animation: ship-hover 5.2s ease-in-out infinite; }
+.galaxy-ship img { display: block; position: relative; width: 100%; height:auto; }
+.galaxy-engine {
+  position: absolute; left: -39%; top: 56%; width: 57%; height: 21%; transform: rotate(-12deg); filter: blur(3px);
+  background: radial-gradient(ellipse at 98% 50%,#edffff 0,#8ef6ff 10%,#35baff 24%,#846cfda6 46%,transparent 70%);
+  transform-origin: right center;
+}
+.galaxy-crew[data-flying='true'] .galaxy-course { animation:map-depart 1.7s both; }
+.galaxy-crew[data-flying='true'] .galaxy-ship { animation:none; }
+.galaxy-crew[data-flying='true'] + .galaxy-transmission { animation:course-message 1.7s both; }
+@keyframes course-message { 0%,40% { opacity:1 } 70%,100% { opacity:0 } }
+.galaxy-transmission { left: 45%; top: 61%; width: clamp(15.2rem,22%,21rem); }
+@keyframes ship-hover {
+  0%,100% { transform: translateY(0) rotate(-.5deg); }
+  50% { transform: translateY(-3%) rotate(.6deg); }
+}
+@keyframes map-depart {
+  0%,16% { transform:translate(0,0) rotate(0deg) scale(1); animation-timing-function:ease-in-out }
+  38% { transform:translate(0,-4%) rotate(var(--course-heading)) scale(.92); animation-timing-function:cubic-bezier(.38,.08,.25,1) }
+  92%,100% { transform:translate(var(--course-x),var(--course-y)) rotate(var(--course-heading)) scale(var(--approach-scale)); }
+}
+.destination-scene { display: grid; place-items: center; }
+.destination-center { position: relative; width: min(52rem,94%); padding: 6rem 0 4rem; text-align: center; }
+.destination-portrait { width: min(43vh,66vw,27rem); margin: 0 auto 1.8rem; }
+.destination-portrait img { display: block; width: 100%; max-height: 43vh; object-fit: contain; filter: drop-shadow(0 0 20px color-mix(in srgb,var(--planet-color) 32%,transparent)); }
+.destination-center .universe-title { position: relative; inset: auto; transform: none; margin: 0 auto; }
+.destination-center .universe-title h1 { font-size: clamp(2.8rem,5.3vw,5rem); }
+.destination-return {
+  margin-top: 1.75rem; padding: .75em 1.3em; min-height: 44px; border: 1px solid #c3a8ff; border-radius: .5rem;
+  color: #fff; background: #22193f; font: 650 1rem/1.2 'Segoe UI',sans-serif; cursor: pointer;
+}
+.destination-return:hover { background: #3c235d; }
+@media (max-width: 760px) {
+  .universe-scene { min-height: max(100svh,44rem); }
+  .terralis-home { --crew-x: .41; --crew-ground: .736; --crew-size: .15; background: #0c0a1c; }
+  .home-art { top: 14.3%; bottom: -13%; width: max(100%,118svh); }
+  .universe-title { top: 13%; }
+  .universe-title h1 { font-size: clamp(2.75rem,10.6vw,4.4rem); }
+  .universe-title p { letter-spacing: .18em; font-size: .72rem; }
+  .home-transmission { left: auto; right: 9%; bottom: 42%; width: min(73%,20rem); }
+  .home-transmission .thought-puffs { right: 65%; top: auto; bottom: -3%; transform: rotate(-65deg); }
+  .galaxy-map .universe-title { top: 14.8%; }
+  .galaxy-map .universe-title h1 { font-size: clamp(1.65rem,6.5vw,3rem); }
+  .galaxy-map .universe-title p { font-size: clamp(.63rem,2.1vw,.85rem); letter-spacing: .14em; }
+  .galaxy-nebula { width: 49%; opacity: .85; }
+  .galaxy-horizon { width: 88%; height: 20%; }
+  .planet-navigation {
+    left: 0; top: 31%; width: 100%; overflow-x: auto; overscroll-behavior-inline: contain;
+    justify-content: flex-start; scroll-snap-type: x proximity; scroll-padding-inline: 1.1rem;
+    padding: .55rem 1.1rem .7rem; scrollbar-width: thin; scrollbar-color: #9472c9 #1b1533;
+  }
+  .planet-choice { flex: 0 0 clamp(8.6rem,35vw,12rem); scroll-snap-align: center; padding: .35rem .4rem .55rem; }
+  .planet-category { font-size: .875rem; }
+  .planet-portrait { height: clamp(6.55rem,14.7svh,9.8rem); }
+  .planet-connector { height: 1.1rem; }
+  .planet-plaque { font-size: .87rem; min-width: 86%; }
+  .map-orbits { top: 40%; height: 15%; }
+  .galaxy-crew { left: -5%; width: 49%; top: 75%; }
+  .galaxy-transmission { left: auto; right: 4.5%; top: 64%; width: min(54%,17rem); }
+  .rock-near { width: 14%; top: 56%; }
+  .rock-far { top: 66%; }
+}
+@media (max-width: 390px) {
+  .home-transmission { right: 5.5%; width: 79%; }
+  .galaxy-transmission { width: 60%; }
+}
+@media (min-width: 761px) and (max-height: 650px) {
+  .universe-scene { min-height: 38.5rem; }
+  .home-transmission { bottom: 36.5%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .galaxy-ship, .galaxy-crew[data-flying='true'] .galaxy-course { animation: none; }
+  .planet-portrait { transition: none; }
+}
+
+
+@media (min-width: 761px) and (max-width: 1130px) {
+  .galaxy-map .universe-title { top: max(5rem, 9%); }
+  .planet-navigation { top: 29%; }
+  .map-orbits { top: 36%; }
+}
+
+.space-weather { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.meteor {
+  position:absolute; width:clamp(34px,5vw,88px); height:2px; border-radius:100%;
+  background:linear-gradient(90deg,#edffff,#83dafe 12%,#9185f680 48%,transparent);
+  opacity:0; transform-origin:left center; animation:meteor-fall linear infinite;
+}
+.meteor::before { content:""; position:absolute; left:0; top:-1px; width:4px; height:4px; border-radius:50%; background:#e2ffff; box-shadow:0 0 7px #8cddff; }
+@keyframes meteor-fall {
+  0% { transform:translate(6vw,-6vh) rotate(-38deg) scaleX(.3); opacity:0 }
+  3% { opacity:.88 }
+  15% { opacity:.7 }
+  20%,100% { transform:translate(-22vw,19vh) rotate(-38deg) scaleX(1); opacity:0 }
+}
+.drifting-asteroid { position:absolute; display:block; animation:asteroid-drift ease-in-out infinite alternate; }
+.space-weather .drifting-asteroid img { position:relative; display:block; width:100%; opacity:.86; animation:asteroid-tumble 31s linear infinite; }
+@keyframes asteroid-drift { from { transform:translate(-6vw,-5vh) } to { transform:translate(10vw,8vh) } }
+@keyframes asteroid-tumble { to { transform:rotate(360deg) } }
+.rock-near { animation:near-rock 22s ease-in-out infinite alternate; }
+.rock-far { animation:far-rock 34s ease-in-out infinite alternate; }
+@keyframes near-rock { from { transform:translate(-1vw,0) rotate(-7deg) } to { transform:translate(3vw,-5vh) rotate(24deg) } }
+@keyframes far-rock { from { transform:translate(0,0) rotate(-82deg) } to { transform:translate(4vw,4vh) rotate(-120deg) } }
+.app[data-reduced="true"] :is(.galaxy-course,.galaxy-ship,.galaxy-transmission,.drifting-asteroid,.drifting-asteroid img,.rock-near,.rock-far) { animation:none; }
+.app[data-reduced="true"] .meteor { display:none; }
+@media(max-width:760px) {
+  .meteor:nth-child(n+5),.drifting-asteroid:last-child { display:none; }
+  .galaxy-transmission { top:62.5%; }
+}
+
+@media(max-width:380px) {
+  .galaxy-transmission { width:65%; right:3%; }
+  .galaxy-transmission .thought-content { padding:14px; }
+}
+.course-status { position:absolute; bottom:1.25rem; left:50%; transform:translateX(-50%); margin:0; padding:.45rem .9rem; border-radius:8px; background:#15132de8; color:#e3f9ff; white-space:nowrap; }

@@ -1,5 +1,15 @@
 # Decision record
 
+## Foreground rendering and occasional sky motion
+
+The production profile found repeated idle sky submissions and 54 draws per seated wave frame. Keep the original static artwork and use a pooled 2D asteroid and meteor. Submit the entire rigid suit in one draw. Keep startup paint independent of model and shader readiness, and defer adaptive backing-store changes until the current animation or interaction has settled. [Rendering contract](ARCHITECTURE.md)
+
+## Holographic navigation · 2026-12-04
+
+The current owner brief supersedes the illustrated travel and temporary destination specifications below. Keep React, esbuild, the original rigid character, animation sampler, profile records and licensed sources. Build the tablet and orbital system with small reusable meshes. Use named portfolio sections, projected HTML controls and HTML articles. Use Natural Earth coastlines for the full sphere because the existing globe art covers a cropped horizon.
+
+Generate a smaller shipping GLB from the original without modifying source geometry. A static homepage shell and matching scene still provide first paint. The HTML directory remains usable during model loading and when rendering is unavailable. The renderer sleeps once each character, camera or input action settles. [Architecture](ARCHITECTURE.md)
+
 These entries reconstruct the current baseline on 2026-12-03. They are grounded in the owner’s directions and inspected implementation. Proposed alternatives remain open until a recorded decision changes the baseline.
 
 | ID | Status | Decision and basis | Consequence or revisit trigger |
@@ -26,3 +36,21 @@ The owner selected the astronaut as main character, narrator and navigation guid
 ## D10 · Guided adventure and direct portfolio access specified
 
 For the target experience, this decision supersedes D01’s home-only product scope and resolves D09’s open destination after acceptance. Yes leads to launch and the galaxy selector. Maybe later offers reconsideration or direct browsing. All five destinations share accessible content, consistent return navigation and silent-by-default operation. The home-only build remains the implementation baseline. No renderer or asset pipeline has been chosen. [Vision](VISION.md) · [Storyboard](STORYBOARD.md)
+
+## D11 · Phase 1 implementation
+
+The current brief supersedes the earlier home-only, jump-first, vertical travel and final-interior proposals. Terralis is home, Nexora represents Work Experience. The seated wave leads to Yes or No. Every journey uses a horizontal right-facing loading ship. Five temporary pages keep the destination routes usable until their interiors are commissioned.
+
+Use the supplied rigid GLBs for the foreground performance, with named anchor handoffs and one disposable canvas. Use separate illustrations for layered environments, accessible labels and the piloted loading ship. The loader waits for destination images to decode. URLs and browser history represent completed trips. The public CV control exposes the verified email request path until an approved public document arrives.
+
+## D12 · Motion and dialogue revision
+
+Use a single indigo transmission panel with cyan highlights. Page through the conversation one utterance at a time. Give the illustrated map planets a slow rotation, keep labels fixed and route ships from left to right across each scene. Reduced motion keeps manual message navigation and the static art.
+
+## D14 · Original astronaut and launch reliability
+
+Use the supplied astronaut.glb for the Terralis performance, with pilot stills rendered from that model for loading, reduced motion, fallback and cockpit views. Retain the illustrated ship exterior and destination-specific courses from D13. Time the performance independently of asset readiness. Mount the galaxy navigation while its artwork streams.
+
+## D13 · Cartoon crew and destination targeting
+
+Use the original illustrated astronaut at every loading state and animate its matching cutouts. Assemble the home spacecraft from the approved galaxy ship artwork. Limit the left-to-right transit to Terralis. On the galaxy map, course and travel distance come from the selected portrait. Keep each planet upright and rotate around the vertical Y axis in both the selector and destination view.

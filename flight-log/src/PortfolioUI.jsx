@@ -20,11 +20,10 @@ export function Brand({go}) {
   return <a href="#home" className="brand" onClick={e=>{e.preventDefault();go('home')}}><svg viewBox="0 0 48 42" width="45" height="40" aria-hidden="true"><circle cx="24" cy="21" r="11.7" fill="#66e6ed"/><path d="M11 26q11-2 25-15" stroke="#082032" strokeWidth="3" fill="none"/><ellipse cx="24" cy="21" rx="22" ry="6.2" transform="rotate(-32 24 21)" fill="none" stroke="#71eff2" strokeWidth="2"/></svg>TERRALIS</a>;
 }
 
-export function Header({route,go,onCV}) {
+export function Header({route,go}) {
   return <header className="topbar"><Brand go={go}/><nav aria-label="Main navigation">
     {[['home','About'],['universe','Universe'],['contact','Contact']].map(([id,label])=><a href={'#'+id} key={id} aria-current={route===id?'page':undefined} onClick={e=>{e.preventDefault();go(id)}}>{label}</a>)}
-    {onCV?<button className="cv" onClick={onCV}><Icon name="file" size={16}/><span>View CV</span></button>:
-      <a className="cv" href={'mailto:'+profile.email+'?subject=CV%20request'}><Icon name="file" size={16}/><span>View CV</span></a>}
+    <a className="cv" href="asserts/cv/Uditha_Imesh_Software_Engineer_CV.pdf" target="_blank" rel="noopener noreferrer"><Icon name="file" size={16}/><span>View CV</span></a>
   </nav></header>;
 }
 export function Socials() {
@@ -49,8 +48,7 @@ export function Dialog({kind,onClose,quality,setQuality}) {
   useEffect(()=>{if(kind&&!ref.current.open)ref.current.showModal()},[kind]);
   return <dialog ref={ref} aria-labelledby="dialog-title" onClose={onClose} onClick={e=>{if(e.target===ref.current)ref.current.close()}}><article>
     <button className="close" aria-label="Close dialog" onClick={()=>ref.current.close()}><Icon name="close"/></button>
-    <h2 id="dialog-title">{kind==='cv'?'Curriculum vitae':'About Terralis'}</h2>
-    {kind==='cv'?<><p>You can request a copy of my CV by email.</p><a href={'mailto:'+profile.email+'?subject=CV%20request'}>Request my CV</a></>:<>
-    {profile.bio.split('\n\n').map(p=><p key={p}>{p}</p>)}<label>Rendering quality <select value={quality} onChange={e=>setQuality(e.target.value)}>{['low','medium','high'].map(q=><option key={q}>{q}</option>)}</select></label></>}
+    <h2 id="dialog-title">About Terralis</h2>
+    <p>Portfolio site version 1</p><label>Rendering quality <select value={quality} onChange={e=>setQuality(e.target.value)}>{['low','medium','high'].map(q=><option key={q}>{q}</option>)}</select></label>
   </article></dialog>;
 }

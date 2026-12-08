@@ -1,0 +1,317 @@
+﻿[
+    {
+        "skill":  "C#",
+        "file":  "csharp.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Java",
+        "file":  "java.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "TypeScript",
+        "file":  "typescript.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "JavaScript",
+        "file":  "javascript.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Python",
+        "file":  "python.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  ".NET",
+        "file":  "dotnet.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "ASP.NET Core",
+        "file":  "aspnet-core.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg",
+        "note":  "Uses the .NET family mark, not a distinct ASP.NET Core logo."
+    },
+    {
+        "skill":  "Spring Boot",
+        "file":  "spring-boot.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://cdn.simpleicons.org/springboot/6DB33F",
+        "note":  "Spring family mark as fallback."
+    },
+    {
+        "skill":  "React",
+        "file":  "react.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Next.js",
+        "file":  "nextjs.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Entity Framework Core",
+        "file":  "entity-framework-core.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  "Generic ORM/database symbol; no verified distinct brand asset."
+    },
+    {
+        "skill":  "SQL Server",
+        "file":  "sql-server.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "PostgreSQL",
+        "file":  "postgresql.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "MySQL",
+        "file":  "mysql.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Apache Kafka",
+        "file":  "kafka.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://cdn.simpleicons.org/apachekafka/E8EEF8",
+        "note":  ""
+    },
+    {
+        "skill":  "Docker",
+        "file":  "docker.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Kubernetes",
+        "file":  "kubernetes.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Git",
+        "file":  "git.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "GitHub Actions",
+        "file":  "github-actions.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Azure DevOps",
+        "file":  "azure-devops.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "AWS EC2",
+        "file":  "aws-ec2.svg",
+        "status":  "generic-fallback",
+        "source":  "",
+        "note":  "AWS family mark if EC2-specific source unavailable."
+    },
+    {
+        "skill":  "Linux",
+        "file":  "linux.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Microservices",
+        "file":  "microservices.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Distributed Systems",
+        "file":  "distributed-systems.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Clean Architecture",
+        "file":  "clean-architecture.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "REST APIs",
+        "file":  "rest-apis.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "gRPC",
+        "file":  "grpc.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Event-Driven Architecture",
+        "file":  "event-driven-architecture.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "SOLID Principles",
+        "file":  "solid-principles.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Design Patterns",
+        "file":  "design-patterns.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "xUnit",
+        "file":  "xunit.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/xunit/media/main/full-logo.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Moq",
+        "file":  "moq.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  "Generic test-double/testing symbol; no verified distinct logo."
+    },
+    {
+        "skill":  "Unit Testing",
+        "file":  "unit-testing.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Integration Testing",
+        "file":  "integration-testing.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "PyTorch",
+        "file":  "pytorch.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "TensorFlow",
+        "file":  "tensorflow.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+        "note":  ""
+    },
+    {
+        "skill":  "Deep Learning",
+        "file":  "deep-learning.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Computer Vision",
+        "file":  "computer-vision.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Uncertainty Quantification",
+        "file":  "uncertainty-quantification.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Adversarial Robustness",
+        "file":  "adversarial-robustness.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "OWASP Top 10",
+        "file":  "owasp-top-10.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://cdn.simpleicons.org/owasp/E8EEF8",
+        "note":  "OWASP organization logo, not a separate Top 10 logo."
+    },
+    {
+        "skill":  "OAuth 2.0",
+        "file":  "oauth2.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  "Generic authorization symbol."
+    },
+    {
+        "skill":  "JWT",
+        "file":  "jwt.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://cdn.simpleicons.org/jsonwebtokens/E8EEF8",
+        "note":  ""
+    },
+    {
+        "skill":  "API Security",
+        "file":  "api-security.svg",
+        "status":  "generic-concept-icon",
+        "source":  "",
+        "note":  ""
+    },
+    {
+        "skill":  "Kali Linux",
+        "file":  "kali-linux.svg",
+        "status":  "downloaded-brand-candidate",
+        "source":  "https://cdn.simpleicons.org/kalilinux/557C94",
+        "note":  ""
+    }
+]

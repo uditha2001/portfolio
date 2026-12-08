@@ -1,0 +1,586 @@
+[
+  {
+    "category": "Programming Languages",
+    "skill": "C#",
+    "file": "csharp.svg",
+    "fallback": "fallback-code.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/csharp/csharp-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/csharp.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Programming Languages",
+    "skill": "Java",
+    "file": "java.svg",
+    "fallback": "fallback-code.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/java/java-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/java.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Programming Languages",
+    "skill": "TypeScript",
+    "file": "typescript.svg",
+    "fallback": "fallback-code.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/typescript/typescript-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/typescript.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Programming Languages",
+    "skill": "JavaScript",
+    "file": "javascript.svg",
+    "fallback": "fallback-code.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/javascript/javascript-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/javascript.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Programming Languages",
+    "skill": "Python",
+    "file": "python.svg",
+    "fallback": "fallback-code.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/python/python-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/python.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": ".NET",
+    "file": "dotnet.svg",
+    "fallback": "fallback-framework.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg",
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dot-net/dot-net-original.svg",
+      "https://cdn.simpleicons.org/dotnet/A78BFA"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/dotnet.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": "ASP.NET Core",
+    "file": "aspnet-core.svg",
+    "fallback": "fallback-framework.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/dotnetcore/dotnetcore-original.svg",
+      "https://cdn.simpleicons.org/dotnet/A78BFA"
+    ],
+    "note": "Uses the .NET family mark, not a distinct ASP.NET Core logo.",
+    "webPath": "/assets/skills/aspnet-core.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": "Spring Boot",
+    "file": "spring-boot.svg",
+    "fallback": "fallback-framework.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/springboot/6DB33F",
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/spring/spring-original.svg"
+    ],
+    "note": "Spring family mark as fallback.",
+    "webPath": "/assets/skills/spring-boot.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": "React",
+    "file": "react.svg",
+    "fallback": "fallback-framework.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/react/react-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/react.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": "Next.js",
+    "file": "nextjs.svg",
+    "fallback": "fallback-framework.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/nextjs/nextjs-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/nextjs.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Frameworks & Libraries",
+    "skill": "Entity Framework Core",
+    "file": "entity-framework-core.svg",
+    "fallback": "fallback-database.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "Generic ORM/database symbol; no verified distinct brand asset.",
+    "webPath": "/assets/skills/entity-framework-core.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Databases & Messaging",
+    "skill": "SQL Server",
+    "file": "sql-server.svg",
+    "fallback": "fallback-database.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/sql-server.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Databases & Messaging",
+    "skill": "PostgreSQL",
+    "file": "postgresql.svg",
+    "fallback": "fallback-database.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/postgresql/postgresql-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/postgresql.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Databases & Messaging",
+    "skill": "MySQL",
+    "file": "mysql.svg",
+    "fallback": "fallback-database.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/mysql/mysql-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/mysql.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Databases & Messaging",
+    "skill": "Apache Kafka",
+    "file": "kafka.svg",
+    "fallback": "fallback-network.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/apachekafka/E8EEF8",
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/apachekafka/apachekafka-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/kafka.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "Docker",
+    "file": "docker.svg",
+    "fallback": "fallback-container.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/docker/docker-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/docker.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "Kubernetes",
+    "file": "kubernetes.svg",
+    "fallback": "fallback-container.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/kubernetes.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "Git",
+    "file": "git.svg",
+    "fallback": "fallback-branch.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/git/git-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/git.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "GitHub Actions",
+    "file": "github-actions.svg",
+    "fallback": "fallback-branch.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/githubactions/githubactions-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/github-actions.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "Azure DevOps",
+    "file": "azure-devops.svg",
+    "fallback": "fallback-branch.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/azuredevops/azuredevops-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/azuredevops/azuredevops-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/azure-devops.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "AWS EC2",
+    "file": "aws-ec2.svg",
+    "fallback": "fallback-cloud.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/amazonec2/FF9900",
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg"
+    ],
+    "note": "AWS family mark if EC2-specific source unavailable.",
+    "webPath": "/assets/skills/aws-ec2.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skill": "Linux",
+    "file": "linux.svg",
+    "fallback": "fallback-terminal.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linux/linux-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/linux.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "Microservices",
+    "file": "microservices.svg",
+    "fallback": "fallback-network.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/microservices.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "Distributed Systems",
+    "file": "distributed-systems.svg",
+    "fallback": "fallback-network.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/distributed-systems.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "Clean Architecture",
+    "file": "clean-architecture.svg",
+    "fallback": "fallback-layers.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/clean-architecture.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "REST APIs",
+    "file": "rest-apis.svg",
+    "fallback": "fallback-api.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/rest-apis.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "gRPC",
+    "file": "grpc.svg",
+    "fallback": "fallback-api.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/grpc/grpc-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/grpc/grpc-original.svg",
+      "https://raw.githubusercontent.com/cncf/artwork/master/projects/grpc/horizontal/color/grpc-horizontal-color.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/grpc.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "Event-Driven Architecture",
+    "file": "event-driven-architecture.svg",
+    "fallback": "fallback-event.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/event-driven-architecture.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "SOLID Principles",
+    "file": "solid-principles.svg",
+    "fallback": "fallback-layers.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/solid-principles.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Architecture & Engineering",
+    "skill": "Design Patterns",
+    "file": "design-patterns.svg",
+    "fallback": "fallback-pattern.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/design-patterns.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Testing",
+    "skill": "xUnit",
+    "file": "xunit.svg",
+    "fallback": "fallback-check.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/xunit/media/main/full-logo.svg",
+      "https://cdn.jsdelivr.net/gh/xunit/media@main/full-logo.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/xunit.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Software Testing",
+    "skill": "Moq",
+    "file": "moq.svg",
+    "fallback": "fallback-flask.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "Generic test-double/testing symbol; no verified distinct logo.",
+    "webPath": "/assets/skills/moq.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Testing",
+    "skill": "Unit Testing",
+    "file": "unit-testing.svg",
+    "fallback": "fallback-check.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/unit-testing.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Software Testing",
+    "skill": "Integration Testing",
+    "file": "integration-testing.svg",
+    "fallback": "fallback-network.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/integration-testing.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "PyTorch",
+    "file": "pytorch.svg",
+    "fallback": "fallback-brain.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/pytorch/pytorch-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/pytorch.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "TensorFlow",
+    "file": "tensorflow.svg",
+    "fallback": "fallback-brain.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg",
+      "https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/tensorflow/tensorflow-original.svg"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/tensorflow.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "Deep Learning",
+    "file": "deep-learning.svg",
+    "fallback": "fallback-brain.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/deep-learning.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "Computer Vision",
+    "file": "computer-vision.svg",
+    "fallback": "fallback-eye.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/computer-vision.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "Uncertainty Quantification",
+    "file": "uncertainty-quantification.svg",
+    "fallback": "fallback-chart.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/uncertainty-quantification.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "AI & Machine Learning",
+    "skill": "Adversarial Robustness",
+    "file": "adversarial-robustness.svg",
+    "fallback": "fallback-shield.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/adversarial-robustness.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Cybersecurity",
+    "skill": "OWASP Top 10",
+    "file": "owasp-top-10.svg",
+    "fallback": "fallback-shield.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/owasp/E8EEF8"
+    ],
+    "note": "OWASP organization logo, not a separate Top 10 logo.",
+    "webPath": "/assets/skills/owasp-top-10.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Cybersecurity",
+    "skill": "OAuth 2.0",
+    "file": "oauth2.svg",
+    "fallback": "fallback-key.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "Generic authorization symbol.",
+    "webPath": "/assets/skills/oauth2.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Cybersecurity",
+    "skill": "JWT",
+    "file": "jwt.svg",
+    "fallback": "fallback-key.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/jsonwebtokens/E8EEF8"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/jwt.svg",
+    "initialStatus": "generic-fallback"
+  },
+  {
+    "category": "Cybersecurity",
+    "skill": "API Security",
+    "file": "api-security.svg",
+    "fallback": "fallback-lock.svg",
+    "type": "generic",
+    "sources": [],
+    "note": "",
+    "webPath": "/assets/skills/api-security.svg",
+    "initialStatus": "generic-concept-icon"
+  },
+  {
+    "category": "Cybersecurity",
+    "skill": "Kali Linux",
+    "file": "kali-linux.svg",
+    "fallback": "fallback-terminal.svg",
+    "type": "brand-candidate",
+    "sources": [
+      "https://cdn.simpleicons.org/kalilinux/557C94"
+    ],
+    "note": "",
+    "webPath": "/assets/skills/kali-linux.svg",
+    "initialStatus": "generic-fallback"
+  }
+]

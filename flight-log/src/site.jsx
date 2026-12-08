@@ -78,7 +78,7 @@ function Portfolio(){
   }
   return <div className={'app '+(home?'at-home':'away')+(reduced?' reduce':'')} data-phase={nav.phase} data-renderer={ready}>
     <a className="skip" href="#main-content" onClick={e=>{e.preventDefault();document.getElementById('main-content').focus()}}>Skip to content</a>
-    <Header route={nav.route} go={go} onCV={()=>setDialog('cv')}/>
+    <Header route={nav.route} go={go}/>
     <main id="main-content" tabIndex="-1" className={'bridge'+(section?' reading':'')}>
       <SpaceSky suspended={reduced||section||!!dialog}/>
       <div className={'hero-copy'+(home?'':' hidden-copy')} inert={!home} aria-hidden={!home}><HomeIntro go={go}/></div>

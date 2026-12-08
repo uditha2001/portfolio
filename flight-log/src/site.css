@@ -730,9 +730,20 @@ dialog a {
 .entry img {
   max-width: 100%;
 }
+.entry img.project-screenshot {
+  width: 50%;
+  max-width: 360px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  margin-top: 18px;
+  object-fit: cover;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
 .skill-list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
   list-style: none;
   padding: 0;
   gap: 1px;
@@ -740,9 +751,23 @@ dialog a {
   border: 1px solid var(--rule);
 }
 .skill-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 68px;
   background: #0d1d29;
-  padding: 18px;
+  padding: 14px 18px;
   color: #e5eeee;
+}
+.skill-list img {
+  display: block;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+.skill-list span {
+  min-width: 0;
 }
 dialog {
   background: #10212e;

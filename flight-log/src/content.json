@@ -39,7 +39,9 @@
         "MySQL"
       ],
       "outcome": "",
-      "screenshots": [],
+      "screenshots": [
+        "asserts/projects/ems.jpg"
+      ],
       "demo": "",
       "repository": "",
       "featured": true
@@ -48,13 +50,15 @@
       "id": "electronic-device-management",
       "title": "Electronic Device Management System",
       "description": "A desktop application for tracking electronic devices at Hakmana Pradeshiya Sabha.",
-      "contribution": "I built the JavaFX application for recording devices, managing assignments, and generating status reports.",
+      "contribution": "I built the JavaFX application for recording devices and generating status reports.",
       "technologies": [
         "Java",
         "JavaFX"
       ],
       "outcome": "",
-      "screenshots": [],
+      "screenshots": [
+        "asserts/projects/edm.jpg"
+      ],
       "demo": "",
       "repository": "",
       "featured": false
@@ -62,7 +66,7 @@
     {
       "id": "hdd-loc",
       "title": "HDD-LOC",
-      "description": "My final-year research explores how to locate a fault when an XML, HTML, or JSON input causes a program to fail.",
+      "description": "My final-year research focuses on locating semantic bugs triggered by XML, HTML, or JSON inputs.",
       "contribution": "I combined weighted hierarchical delta debugging with spectrum-based fault localization to rank suspicious parts of the input.",
       "technologies": [
         "Python",
@@ -77,28 +81,18 @@
     },
     {
       "id": "liver-tumor-research",
-      "title": "Uncertainty in Liver Tumor Detection",
-      "description": "A research project on how reliably a segmentation model estimates its confidence when a medical image is perturbed.",
-      "contribution": "I studied probability calibration under FGSM and PGD perturbations and examined the limits of MC Dropout and evidential deep learning.",
+      "title": "Uncertainty-Aware Liver Tumor Segmentation",
+      "description": "A research project focused on improving the reliability and adversarial robustness of deep learning models in medical image segmentation.",
+      "contribution": "We developed an Evidential Deep Learning framework combining uncertainty estimation and Spatial-Metamorphic Volatility Auditing to identify unreliable predictions under FGSM and PGD adversarial attacks. Our proposed dual-gate framework achieved 98% PGD attack detection sensitivity without degrading performance on clean images in the experimental evaluation.",
       "technologies": [
-        "Image segmentation",
-        "Uncertainty estimation"
+        "Medical Image Segmentation",
+        "Uncertainty Quantification",
+        "Adversarial Robustness",
+        "Evidential Deep Learning",
+        "Metamorphic Testing",
+        "Selective Prediction"
       ],
-      "outcome": "",
-      "screenshots": [],
-      "demo": "",
-      "repository": "",
-      "featured": false
-    },
-    {
-      "id": "space-portfolio",
-      "title": "Space Portfolio",
-      "description": "A personal portfolio told through four illustrated space scenes.",
-      "contribution": "",
-      "technologies": [
-        "React",
-        "CSS"
-      ],
+      "manuscript": "asserts/researches/An Uncertainty-Aware Selective Prediction.pdf",
       "outcome": "",
       "screenshots": [],
       "demo": "",
@@ -110,17 +104,29 @@
     {
       "id": "factnsoftware",
       "company": "FactNSoftware",
-      "title": "Software Engineer · Part-time consultant",
+      "title": "Software Engineer · Part-time Consultant",
       "start": "2026-01",
       "end": "2026-11",
       "current": false,
       "responsibilities": [
-        "Designed REST and gRPC APIs in ASP.NET Core and worked with PostgreSQL, Docker, and Git.",
-        "Wrote unit and integration tests with xUnit."
+        "Designed and developed payment, invoice, and chat microservices from scratch using ASP.NET Core.",
+        "Integrated PayHere and Azure Communication Services and automated PDF invoice generation.",
+        "Implemented event-driven communication using Kafka, gRPC, and REST APIs, with transactional outbox patterns and background job processing.",
+        "Worked with PostgreSQL, Docker, and Kubernetes in a distributed microservices environment.",
+        "Developed unit and integration tests using xUnit."
       ],
-      "achievements": [
-        "Built the chat, payment, and invoice microservices from scratch.",
-        "Integrated a third-party communication service and the PayHere payment gateway, and automated invoice generation."
+      "achievements": [],
+      "technologies": [
+        "C#",
+        ".NET",
+        "ASP.NET Core",
+        "Microservices",
+        "Kafka",
+        "gRPC",
+        "PostgreSQL",
+        "Docker",
+        "Kubernetes",
+        "xUnit"
       ]
     },
     {
@@ -131,11 +137,25 @@
       "end": "2025-12",
       "current": false,
       "responsibilities": [
-        "Developed ASP.NET Core backend services and React features for multi-tenant applications.",
-        "Worked with SQL Server, Docker, Git, and Azure DevOps, and documented the services in Azure Wiki."
+        "Contributed to the development and maintenance of a multi-tenant, microservices-based e-commerce platform.",
+        "Developed backend services using ASP.NET Core and frontend features using React.",
+        "Implemented full-text search, data export functionality, and adapter synchronization workflows.",
+        "Developed and maintained REST APIs for internal and third-party service integrations.",
+        "Wrote unit and integration tests using xUnit and resolved application issues.",
+        "Collaborated within an Agile development team using SQL Server, Docker, Git, and Azure DevOps, while maintaining technical documentation in Azure Wiki."
       ],
-      "achievements": [
-        "Built and maintained REST APIs for service integrations and wrote xUnit unit and integration tests."
+      "achievements": [],
+      "technologies": [
+        "C#",
+        "ASP.NET Core",
+        "React",
+        "SQL Server",
+        "Microservices",
+        "REST APIs",
+        "Docker",
+        "Azure DevOps",
+        "xUnit",
+        "Git"
       ]
     }
   ]

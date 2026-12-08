@@ -124,7 +124,7 @@ export default function Portfolio(){
   return <div className={'app '+(home?'at-home':'away')+(reduced?' reduce':'')} data-phase={home?'home':'portfolio'} data-active={active} data-renderer={ready}>
     <a className="skip" href="#work-experience">Skip to portfolio</a>
     <SpaceSky suspended={reduced||!!dialog}/>
-    <Header route={active} onCV={()=>setDialog('cv')} sound={sound} onSound={toggleSound}/>
+    <Header route={active} sound={sound} onSound={toggleSound}/>
     <main className="portfolio-layout">
       <section className="bridge" id="home" aria-label="About me" tabIndex="-1">
         <div className="hero-copy"><HomeIntro/></div>

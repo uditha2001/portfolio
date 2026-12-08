@@ -491,17 +491,6 @@
   },
   {
     "category": "AI & Machine Learning",
-    "skill": "Computer Vision",
-    "file": "computer-vision.svg",
-    "fallback": "fallback-eye.svg",
-    "type": "generic",
-    "sources": [],
-    "note": "",
-    "webPath": "/assets/skills/computer-vision.svg",
-    "initialStatus": "generic-concept-icon"
-  },
-  {
-    "category": "AI & Machine Learning",
     "skill": "Uncertainty Quantification",
     "file": "uncertainty-quantification.svg",
     "fallback": "fallback-chart.svg",
@@ -569,18 +558,5 @@
     "note": "",
     "webPath": "/assets/skills/api-security.svg",
     "initialStatus": "generic-concept-icon"
-  },
-  {
-    "category": "Cybersecurity",
-    "skill": "Kali Linux",
-    "file": "kali-linux.svg",
-    "fallback": "fallback-terminal.svg",
-    "type": "brand-candidate",
-    "sources": [
-      "https://cdn.simpleicons.org/kalilinux/557C94"
-    ],
-    "note": "",
-    "webPath": "/assets/skills/kali-linux.svg",
-    "initialStatus": "generic-fallback"
   }
 ]

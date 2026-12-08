@@ -73,7 +73,6 @@ All files are initially generic icons. Run the downloader to replace the brand c
 | PyTorch | `pytorch.svg` | Brand candidate |
 | TensorFlow | `tensorflow.svg` | Brand candidate |
 | Deep Learning | `deep-learning.svg` | Generic concept icon |
-| Computer Vision | `computer-vision.svg` | Generic concept icon |
 | Uncertainty Quantification | `uncertainty-quantification.svg` | Generic concept icon |
 | Adversarial Robustness | `adversarial-robustness.svg` | Generic concept icon |
 
@@ -85,4 +84,3 @@ All files are initially generic icons. Run the downloader to replace the brand c
 | OAuth 2.0 | `oauth2.svg` | Generic concept icon: Generic authorization symbol. |
 | JWT | `jwt.svg` | Brand candidate |
 | API Security | `api-security.svg` | Generic concept icon |
-| Kali Linux | `kali-linux.svg` | Brand candidate |

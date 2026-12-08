@@ -1,7 +1,7 @@
 {
   "name": "Uditha Imesh",
   "title": "Associate Software Engineer",
-  "bio": "I’m a software engineer based in Sri Lanka. I build backend services in C# and ASP.NET Core and develop full-stack applications with React and Java. At FactNSoftware, I built the services behind chat, payments, and invoicing.\n\nI study Computer Science (Honours) at the University of Ruhuna, where I led the team that built an examination management system for the Department of Computer Science.",
+  "bio": "I’m a software engineer based in Sri Lanka. I build scalable backend systems, design microservices architectures, and develop modern full-stack applications with a focus on performance, security, and reliability. At FactNSoftware, I built the services behind chat, payments, and invoicing.\n\nI study Computer Science (Honours) at the University of Ruhuna, where I led the team that built an examination management system for the Department of Computer Science.",
   "skills": [
     "C#",
     "ASP.NET Core",

@@ -693,6 +693,42 @@ button:disabled {
   margin: 0 auto;
   padding: 12px 0 50px;
 }
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  margin-bottom: 12px;
+  padding: 3px 1px 9px;
+  background: #08121eed;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-color: #42636b transparent;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+.section-nav a {
+  flex: 0 0 auto;
+  padding: 7px 11px;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+  color: #b4c3ce;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.section-nav a:hover,
+.section-nav a[aria-current="page"] {
+  border-color: #63858e;
+  color: var(--cyan);
+}
+.section-nav a[aria-current="page"] {
+  border-color: var(--cyan);
+  background: #11273380;
+}
 .section-page h1 {
   margin: 30px 0 35px;
 }
@@ -957,6 +993,13 @@ dialog select {
   }
   .section-page {
     padding-bottom: 12px;
+  }
+  .section-nav {
+    gap: 5px;
+  }
+  .section-nav a {
+    padding: 7px 9px;
+    font-size: 12px;
   }
   .section-page h1 {
     font-size: 46px;

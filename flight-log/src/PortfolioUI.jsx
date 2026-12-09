@@ -17,7 +17,7 @@ export function Icon({name,size=18}) {
 }
 
 export function Brand({go}) {
-  return <a href="#home" className="brand" onClick={e=>{e.preventDefault();go('home')}}><svg viewBox="0 0 48 42" width="45" height="40" aria-hidden="true"><circle cx="24" cy="21" r="11.7" fill="#66e6ed"/><path d="M11 26q11-2 25-15" stroke="#082032" strokeWidth="3" fill="none"/><ellipse cx="24" cy="21" rx="22" ry="6.2" transform="rotate(-32 24 21)" fill="none" stroke="#71eff2" strokeWidth="2"/></svg>TERRALIS</a>;
+  return <a href="#home" className="brand" onClick={e=>{e.preventDefault();go('home')}}><svg viewBox="0 0 48 42" width="45" height="40" aria-hidden="true"><circle cx="24" cy="21" r="11.7" fill="#66e6ed"/><path d="M11 26q11-2 25-15" stroke="#082032" strokeWidth="3" fill="none"/><ellipse cx="24" cy="21" rx="22" ry="6.2" transform="rotate(-32 24 21)" fill="none" stroke="#71eff2" strokeWidth="2"/></svg><span>TERRALIS</span><span className="brand-description">| Personal Portfolio</span></a>;
 }
 
 export function Header({route,go}) {
@@ -49,6 +49,8 @@ export function Dialog({kind,onClose,quality,setQuality}) {
   return <dialog ref={ref} aria-labelledby="dialog-title" onClose={onClose} onClick={e=>{if(e.target===ref.current)ref.current.close()}}><article>
     <button className="close" aria-label="Close dialog" onClick={()=>ref.current.close()}><Icon name="close"/></button>
     <h2 id="dialog-title">About Terralis</h2>
+    <p>Terralis is an interactive, space-themed developer portfolio that transforms the traditional portfolio experience into a journey of exploration. It showcases my professional experience, technical skills, projects, and research through an immersive digital universe.</p>
+    <p>Inspired by curiosity, technology, and the limitless possibilities of space, Terralis reflects my passion for software engineering, innovation, and continuous learning.</p>
     <p>Portfolio site version 1</p><label>Rendering quality <select value={quality} onChange={e=>setQuality(e.target.value)}>{['low','medium','high'].map(q=><option key={q}>{q}</option>)}</select></label>
   </article></dialog>;
 }

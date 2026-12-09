@@ -48,8 +48,9 @@ function Portfolio(){
     if(!player)return;
     let active=(nav.phase==='home'||nav.phase==='closing')&&musicEnabled;
     function removeGestureListeners(){
-      window.removeEventListener('pointerdown',attempt);
-      window.removeEventListener('keydown',attempt);
+      for(const type of ['pointerdown','touchend','click','keydown']){
+        document.removeEventListener(type,attempt,true);
+      }
     }
     function attempt(){
       if(!active)return;
@@ -64,8 +65,9 @@ function Portfolio(){
     }
     if(active){
       attempt();
-      window.addEventListener('pointerdown',attempt);
-      window.addEventListener('keydown',attempt);
+      for(const type of ['pointerdown','touchend','click','keydown']){
+        document.addEventListener(type,attempt,true);
+      }
     }else player.pause();
     return ()=>{active=false;removeGestureListeners()};
   },[nav.phase,musicEnabled]);

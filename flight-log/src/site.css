@@ -187,11 +187,17 @@ button:disabled {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   font-weight: 710;
   letter-spacing: .21em;
   font-size: 20px;
   color: #f1f8fa;
+  white-space: nowrap;
+}
+.brand-description {
+  font-size: .72em;
+  font-weight: 500;
+  letter-spacing: .02em;
 }
 .topbar nav {
   display: flex;
@@ -875,6 +881,10 @@ dialog select {
     gap: 6px;
     letter-spacing: .14em;
   }
+  .brand-description {
+    font-size: .68em;
+    letter-spacing: 0;
+  }
   .brand svg {
     width: 34px;
   }
@@ -895,6 +905,16 @@ dialog select {
     display: block;
     padding-top: 34px;
     padding-bottom: clamp(340px, 92vw, 500px);
+  }
+  @media (max-width:500px) {
+    .topbar {
+      flex-wrap: wrap;
+      padding-block: 8px;
+    }
+    .topbar nav {
+      width: 100%;
+      justify-content: flex-end;
+    }
   }
   .hero-copy {
     width: 100%;

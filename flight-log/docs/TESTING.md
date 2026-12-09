@@ -1,5 +1,9 @@
 # Verification guide
 
+## Welcome-page background music · 2026-12-09
+
+The production build includes `asserts/musics/quiet_orbit.mp3`. On the welcome page the player attempts autoplay at reduced volume; if the browser rejects it with `NotAllowedError`, it retries on pointer or keyboard input. The footer toggle persists the visitor's preference, and playback pauses outside the welcome page. In the local production preview, the MP3 returned HTTP 200 and played without prior interaction; the footer toggle stopped and restarted it, and leaving and returning to the welcome page paused and resumed playback. Audible autoplay remains browser-policy dependent.
+
 ## Foreground performance and static space background · 2026-12-04
 
 Two production builds were exercised with the same Chrome DevTools Protocol harness on Windows, Chrome 158.0.8127.107, Intel UHD Graphics via ANGLE D3D11, 1440 × 900 CSS pixels, device DPR 1 and default quality. Each run used a fresh browser context. Playwright fulfilled requests directly from that build's dist directory. There was no network throttling. Available system memory at the end of the two sessions was 815 and 745 MiB. Driver and file caches and competing system work were uncontrolled. [Recorded samples](verification/render-profile.json)

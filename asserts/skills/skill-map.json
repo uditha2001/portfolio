@@ -284,7 +284,7 @@
   },
   {
     "category": "DevOps & Cloud",
-    "skill": "AWS EC2",
+    "skill": "AWS",
     "file": "aws-ec2.svg",
     "fallback": "fallback-cloud.svg",
     "type": "brand-candidate",
@@ -382,28 +382,6 @@
     "initialStatus": "generic-concept-icon"
   },
   {
-    "category": "Software Architecture & Engineering",
-    "skill": "SOLID Principles",
-    "file": "solid-principles.svg",
-    "fallback": "fallback-layers.svg",
-    "type": "generic",
-    "sources": [],
-    "note": "",
-    "webPath": "/assets/skills/solid-principles.svg",
-    "initialStatus": "generic-concept-icon"
-  },
-  {
-    "category": "Software Architecture & Engineering",
-    "skill": "Design Patterns",
-    "file": "design-patterns.svg",
-    "fallback": "fallback-pattern.svg",
-    "type": "generic",
-    "sources": [],
-    "note": "",
-    "webPath": "/assets/skills/design-patterns.svg",
-    "initialStatus": "generic-concept-icon"
-  },
-  {
     "category": "Software Testing",
     "skill": "xUnit",
     "file": "xunit.svg",
@@ -498,17 +476,6 @@
     "sources": [],
     "note": "",
     "webPath": "/assets/skills/uncertainty-quantification.svg",
-    "initialStatus": "generic-concept-icon"
-  },
-  {
-    "category": "AI & Machine Learning",
-    "skill": "Adversarial Robustness",
-    "file": "adversarial-robustness.svg",
-    "fallback": "fallback-shield.svg",
-    "type": "generic",
-    "sources": [],
-    "note": "",
-    "webPath": "/assets/skills/adversarial-robustness.svg",
     "initialStatus": "generic-concept-icon"
   },
   {

@@ -54,3 +54,7 @@ Use the supplied astronaut.glb for the Terralis performance, with pilot stills r
 ## D13 · Cartoon crew and destination targeting
 
 Use the original illustrated astronaut at every loading state and animate its matching cutouts. Assemble the home spacecraft from the approved galaxy ship artwork. Limit the left-to-right transit to Terralis. On the galaxy map, course and travel distance come from the selected portrait. Keep each planet upright and rotate around the vertical Y axis in both the selector and destination view.
+
+## D15 · Welcome-page background music · 2026-12-09
+
+Play the supplied Quiet Orbit track automatically on the welcome page when browser policy permits. Retry after a pointer or keyboard interaction when audible autoplay is blocked, and provide a persistent footer toggle so visitors can disable music. Pause it outside the welcome page.

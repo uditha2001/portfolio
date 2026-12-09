@@ -1,5 +1,9 @@
 # Project handoff
 
+## Welcome-page background music · 2026-12-09
+
+Added the supplied Quiet Orbit track to the welcome page with an immediate autoplay attempt, a first-interaction retry for browsers that block audible autoplay, and a persistent footer toggle. Playback pauses outside the welcome page. The production build copies the MP3 into the deployable output. See [verification](TESTING.md).
+
 ## Background simplification and foreground profiling
 
 Restored a stationary nebula and starfield with occasional CSS flights from a two-element pool. Removed the instanced rock pass and framebuffer copy. Batched the original suit, reduced duplicate clip sampling and measured startup, idle, waves, camera movement and repeated navigation in production. [Verification](TESTING.md)

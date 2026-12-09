@@ -10,21 +10,24 @@ const assets=['art/astronaut.webp','art/universe/stars.webp','art/universe/galax
 const cv='asserts/cv/Uditha_Imesh_Software_Engineer_CV.pdf';
 const manuscript='asserts/researches/An Uncertainty-Aware Selective Prediction.pdf';
 const projectAssets=['asserts/projects/ems.jpg','asserts/projects/edm.jpg'];
+const musicAsset='asserts/musics/quiet_orbit.mp3';
 const skillIcons=JSON.parse(await readFile('../asserts/skills/skill-map.json','utf8')).map(item=>item.file);
 const skillAssets=skillIcons.map(file=>'assets/skills/'+file);
-const keep=new Set([...assets,...skillAssets,...projectAssets,cv,manuscript,'models/astronaut.glb','index.html','site.js','site.css']);
+const keep=new Set([...assets,...skillAssets,...projectAssets,cv,manuscript,musicAsset,'models/astronaut.glb','index.html','site.js','site.css']);
 const options={entryPoints:['src/site.jsx'],external:['./art/*'],bundle:true,outdir:'dist',format:'esm',splitting:true,chunkNames:'modules/[name]-[hash]',minify:true,jsx:'automatic',metafile:true,define:{'process.env.NODE_ENV':'"production"'}};
 await mkdir('dist/models',{recursive:true});
 await mkdir('dist/art/universe',{recursive:true});
 await mkdir('dist/asserts/cv',{recursive:true});
 await mkdir('dist/asserts/researches',{recursive:true});
 await mkdir('dist/asserts/projects',{recursive:true});
+await mkdir('dist/asserts/musics',{recursive:true});
 await mkdir('dist/assets/skills',{recursive:true});
 for(const path of assets)await copyFile('public/'+path,'dist/'+path);
 for(const file of skillIcons)await copyFile('../asserts/skills/'+file,'dist/assets/skills/'+file);
 await copyFile('../'+cv,'dist/'+cv);
 await copyFile('../'+manuscript,'dist/'+manuscript);
 for(const path of projectAssets)await copyFile('../'+path,'dist/'+path);
+await copyFile('../'+musicAsset,'dist/'+musicAsset);
 await writeFile('dist/models/astronaut.glb',packAstronaut(await readFile('public/models/astronaut.glb')));
 
 async function shell() {

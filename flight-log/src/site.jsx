@@ -21,9 +21,10 @@ function Portfolio(){
   const [mountStage,setMountStage]=useState(()=>nav.phase!=='section');
   const [systemReduce,setSystemReduce]=useState(()=>matchMedia('(prefers-reduced-motion: reduce)').matches);
   const [pause,setPause]=useState(()=>readPreference('pause','false')==='true');
+  const [musicEnabled,setMusicEnabled]=useState(()=>readPreference('music','true')==='true');
   const [quality,setQuality]=useState(()=>readPreference('quality','medium'));
   const host=useRef(null),canvas=useRef(null),labels=useRef([]),api=useRef(null),live=useRef(nav),lastPlanet=useRef(null);
-  const greeting=useRef(null);
+  const greeting=useRef(null),music=useRef(null);
   const reduced=pause||systemReduce, opts=useRef(null);
   live.current=nav;opts.current={reduced,paused:!!dialog,quality};
   const go=useCallback(route=>{
@@ -42,6 +43,32 @@ function Portfolio(){
     window.addEventListener('popstate',back);window.addEventListener('hashchange',back);
     return ()=>{query.removeEventListener('change',change);window.removeEventListener('popstate',back);window.removeEventListener('hashchange',back)};
   },[]);
+  useEffect(()=>{
+    const player=music.current;
+    if(!player)return;
+    let active=(nav.phase==='home'||nav.phase==='closing')&&musicEnabled;
+    function removeGestureListeners(){
+      window.removeEventListener('pointerdown',attempt);
+      window.removeEventListener('keydown',attempt);
+    }
+    function attempt(){
+      if(!active)return;
+      player.volume=.35;
+      const playback=player.play();
+      if(playback)void playback.then(removeGestureListeners,error=>{
+        if(error.name!=='NotAllowedError'&&error.name!=='AbortError'){
+          console.error('Background music could not be played.',error);
+          removeGestureListeners();
+        }
+      });
+    }
+    if(active){
+      attempt();
+      window.addEventListener('pointerdown',attempt);
+      window.addEventListener('keydown',attempt);
+    }else player.pause();
+    return ()=>{active=false;removeGestureListeners()};
+  },[nav.phase,musicEnabled]);
   useEffect(()=>{
     if(!mountStage)return;
     const controller=new AbortController();
@@ -76,8 +103,13 @@ function Portfolio(){
     const keys={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down','+':'in','=':'in','-':'out',Home:'reset'};
     if(nav.phase==='map'&&keys[e.key]){e.preventDefault();api.current?.control(keys[e.key])}
   }
+  function toggleMusic(){
+    const enabled=!musicEnabled;
+    setMusicEnabled(enabled);savePreference('music',String(enabled));
+  }
   return <div className={'app '+(home?'at-home':'away')+(reduced?' reduce':'')} data-phase={nav.phase} data-renderer={ready}>
     <a className="skip" href="#main-content" onClick={e=>{e.preventDefault();document.getElementById('main-content').focus()}}>Skip to content</a>
+    <audio ref={music} src="./asserts/musics/quiet_orbit.mp3" loop preload="auto" aria-hidden="true"/>
     <Header route={nav.route} go={go}/>
     <main id="main-content" tabIndex="-1" className={'bridge'+(section?' reading':'')}>
       <SpaceSky suspended={reduced||section||!!dialog}/>
@@ -102,6 +134,7 @@ function Portfolio(){
     </main>
     <footer className="footer"><span className="location"><Icon name="pin" size={15}/>Based in Sri Lanka</span><div>
       {!systemReduce&&<button aria-pressed={pause} onClick={()=>{setPause(!pause);savePreference('pause',String(!pause))}}><Icon name={pause?'play':'pause'} size={14}/>{pause?'Motion off':'Motion on'}</button>}
+      <button aria-pressed={musicEnabled} onClick={toggleMusic}><Icon name={musicEnabled?'pause':'play'} size={14}/>{musicEnabled?'Music on':'Music off'}</button>
       <button onClick={()=>setDialog('about')}>About Terralis</button></div></footer>
     <Dialog kind={dialog} onClose={()=>setDialog(null)} quality={quality} setQuality={q=>{setQuality(q);savePreference('quality',q)}}/>
   </div>;

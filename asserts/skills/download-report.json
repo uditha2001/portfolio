@@ -140,7 +140,7 @@
         "note":  ""
     },
     {
-        "skill":  "AWS EC2",
+        "skill":  "AWS",
         "file":  "aws-ec2.svg",
         "status":  "generic-fallback",
         "source":  "",
@@ -191,20 +191,6 @@
     {
         "skill":  "Event-Driven Architecture",
         "file":  "event-driven-architecture.svg",
-        "status":  "generic-concept-icon",
-        "source":  "",
-        "note":  ""
-    },
-    {
-        "skill":  "SOLID Principles",
-        "file":  "solid-principles.svg",
-        "status":  "generic-concept-icon",
-        "source":  "",
-        "note":  ""
-    },
-    {
-        "skill":  "Design Patterns",
-        "file":  "design-patterns.svg",
         "status":  "generic-concept-icon",
         "source":  "",
         "note":  ""
@@ -268,13 +254,6 @@
     {
         "skill":  "Uncertainty Quantification",
         "file":  "uncertainty-quantification.svg",
-        "status":  "generic-concept-icon",
-        "source":  "",
-        "note":  ""
-    },
-    {
-        "skill":  "Adversarial Robustness",
-        "file":  "adversarial-robustness.svg",
         "status":  "generic-concept-icon",
         "source":  "",
         "note":  ""

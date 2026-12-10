@@ -23,7 +23,7 @@ export function Brand({go}) {
 export function Header({route,go}) {
   return <header className="topbar"><Brand go={go}/><nav aria-label="Main navigation">
     {[['home','About'],['universe','Universe'],['contact','Contact']].map(([id,label])=><a href={'#'+id} key={id} aria-current={route===id?'page':undefined} onClick={e=>{e.preventDefault();go(id)}}>{label}</a>)}
-    <a className="cv" href="asserts/cv/Uditha_Imesh_Software_Engineer_CV.pdf" target="_blank" rel="noopener noreferrer"><Icon name="file" size={16}/><span>View CV</span></a>
+    <a className="cv" href="asserts/cv/Uditha_Imesh_Software_Engineer_CV.pdf"><Icon name="file" size={16}/><span>View CV</span></a>
   </nav></header>;
 }
 export function Socials() {
